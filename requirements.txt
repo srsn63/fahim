@@ -1,0 +1,13 @@
+flask
+pillow
+opencv-python
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+tqdm
+kaggle
+pydicom
+grad-cam
+reportlab
